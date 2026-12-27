@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+
+def repo = System.getenv('GITHUB_REPOSITORY') ?: 'AWI-St/El-Botin'
+
+android {
+    namespace 'es.casa.botin'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'es.casa.botin'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        buildConfigField 'String', 'BASE', "\"https://raw.githubusercontent.com/${repo}/main/juego/\""
+        buildConfigField 'String', 'APK', "\"https://raw.githubusercontent.com/${repo}/apk/el-botin.apk\""
+    }
+    buildFeatures { buildConfig true }
+    // El juego que va dentro de la app es el mismo que se publica.
+    sourceSets { main { assets.srcDirs = ['../juego'] } }
+    // Sale sin firmar; se firma aparte con firma/firmar.py.
+    buildTypes { release { minifyEnabled false } }
+    lint { checkReleaseBuilds false }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

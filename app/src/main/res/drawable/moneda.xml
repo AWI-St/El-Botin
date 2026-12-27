@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Doblón con calavera -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#A86A00" android:pathData="M24,56a30,30 0,1 0,60 0a30,30 0,1 0,-60 0Z" />
+    <path android:fillColor="#FFCF3D" android:pathData="M24,53a30,30 0,1 0,60 0a30,30 0,1 0,-60 0Z" />
+    <path android:fillColor="#EAA80F" android:pathData="M30,53a24,24 0,1 0,48 0a24,24 0,1 0,-48 0Z" />
+    <path android:fillColor="#5A2A08" android:pathData="M40,50a14,14 0,1 1,28 0c0,5 -2,8 -5,10v7h-18v-7c-3,-2 -5,-5 -5,-10Z" />
+    <path android:fillColor="#FFE48A" android:pathData="M44.500,51a4,4.500 0,1 0,8 0a4,4.500 0,1 0,-8 0ZM55.500,51a4,4.500 0,1 0,8 0a4,4.500 0,1 0,-8 0ZM54,56l-2.500,4.500h5Z" />
+</vector>
