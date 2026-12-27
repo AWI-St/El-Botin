@@ -1,0 +1,46 @@
+== APK definitivo
+Performing Streamed Install
+Success
+Starting: Intent { cmp=es.casa.botin/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: es.casa.botin/.MainActivity
+TotalTime: 5075
+WaitTime: 5142
+Complete
+Vivo: 3292
+Starting: Intent { cmp=es.casa.botin/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: es.casa.botin/.MainActivity
+TotalTime: 2114
+WaitTime: 2120
+Complete
+Success
+== Actualizador
+Performing Streamed Install
+Success
+Starting: Intent { cmp=es.casa.botin/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: es.casa.botin/.MainActivity
+TotalTime: 2575
+WaitTime: 2581
+Complete
+Tras la primera apertura:
+total 124
+-rw------- 1 u0_a193 u0_a193 119806 2026-12-27 17:10 juego-6.html
+Starting: Intent { cmp=es.casa.botin/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: es.casa.botin/.MainActivity
+TotalTime: 1450
+WaitTime: 1514
+Complete
+Tras reabrir:
+total 124
+-rw------- 1 u0_a193 u0_a193 119806 2026-12-27 17:10 juego-6.html
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="intentos" value="0" />
+</map>
